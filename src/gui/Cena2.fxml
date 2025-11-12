@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.control.Button?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="gui.CenaController"
+            prefWidth="500" prefHeight="350">
+
+    <Circle fx:id="bolinha" radius="30" fill="blue" layoutX="250" layoutY="150"/>
+
+    <Button text="▲" layoutX="220" layoutY="60" onAction="#moverCima"/>
+    <Button text="▼" layoutX="220" layoutY="240" onAction="#moverBaixo"/>
+    <Button text="◀" layoutX="160" layoutY="150" onAction="#moverEsquerda"/>
+    <Button text="▶" layoutX="280" layoutY="150" onAction="#moverDireita"/>
+
+    <Button text="Ir para Cena 1" layoutX="50" layoutY="300" onAction="#irParaCena1"/>
+    <Button text="Ir para Cena 3" layoutX="190" layoutY="300" onAction="#irParaCena3"/>
+    <Button text="Ir para Cena 4" layoutX="330" layoutY="300" onAction="#irParaCena4"/>
+</AnchorPane>
